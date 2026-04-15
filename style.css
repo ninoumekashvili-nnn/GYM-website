@@ -1,0 +1,136 @@
+body{
+    margin:0 auto;
+    padding:0; 
+}
+header nav ul li{
+    display: inline-block;
+    padding: 15px;
+    margin: 10px;
+    cursor: auto; 
+}
+header nav ul{
+    text-align: end;
+}
+header nav ol li{
+    display: inline-block;
+    font-size: 25px;
+}
+header nav ol{
+    margin-top: -60px;
+}
+.work{
+     margin-right: 8px; 
+}
+.menu{
+    border: 2px solid gray;
+    border-radius: 5px;
+    background-color: gray;
+    color: white;
+}
+header{
+    border-bottom: 3px solid gray;
+    margin: 20px;
+}
+.search-box {
+    display: flex;
+    justify-content: center;
+    margin: 30px 0;
+    margin-top: -59px;
+  }
+  
+  .search-box input {
+    padding: 10px;
+    width: 250px;
+    border: 1px solid #ccc;
+    border-radius: 5px 0 0 5px;
+    outline: none;
+  }
+  
+  .search-box button {
+    padding: 10px 20px;
+    border: none;
+    background: black;
+    color: white;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+  }
+/*ჯერჯერობით მორჩა მენიუზე მუშაობა*/
+
+/*მთავარი ფოტო*/
+.hero{
+    position: relative;
+    width: 100%;
+    height: 60vh;
+}
+.hero img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.hero-txt{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+}
+
+/*პატარა ტექსტი*/
+.txt2{
+    
+    text-align: center;
+    font-size:45px;
+    margin: 10px;
+    padding: 10px;
+}
+
+/*სამი შვილი */
+.row{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+.conteiner{
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 10px;
+
+}
+.card {
+    width: 100%;
+    border: 1px solid gray;
+    padding: 10px;
+    border-radius: 3px;
+     flex: 1; /* ყველა ერთნაირი სიგანე */
+     display: flex;
+    flex-direction: column;
+
+  }
+  
+ .card img {
+    width: 100%;
+    height: 300px; /* ყველა ერთ ზომაზე */
+    object-fit: cover; /* არ დაიბრიცება */
+    display: block;
+    border-radius: 8px;
+}
+
+
+/*კონტაქტები*/
+.footer {
+  
+    color: white;
+    text-align: center;
+    padding: 20px 20px;
+    margin-top: 40px; 
+    background: linear-gradient(to right, #000000, #434343);
+  }
+.footer h3 {
+ margin-bottom: 15px;
+}
+.footer p {
+ margin: 5px 0;
+color: #ccc;
+  }
+ 
